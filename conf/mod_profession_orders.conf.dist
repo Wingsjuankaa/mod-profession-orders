@@ -1,0 +1,57 @@
+#
+# Profession Orders Module Configuration
+#
+
+[worldserver]
+
+########################################
+# Profession Orders Configuration
+########################################
+#
+#    ProfessionOrders.Enable
+#        Description: Enable or disable the profession orders module.
+#        Default:     1 (Enabled)
+#                     0 (Disabled)
+#
+
+ProfessionOrders.Enable = 1
+
+#
+#    ProfessionOrders.RefreshInterval
+#        Description: Time in hours between order rotations.
+#        Default:     24
+#
+
+ProfessionOrders.RefreshInterval = 24
+
+#
+#    ProfessionOrders.MaxGatheringOrders
+#        Description: Number of gathering orders (category 0) to show.
+#        Default:     3
+#
+
+ProfessionOrders.MaxGatheringOrders = 3
+
+#
+#    ProfessionOrders.MaxCraftingOrders
+#        Description: Number of crafting orders (category 1) to show.
+#        Default:     2
+#
+
+ProfessionOrders.MaxCraftingOrders = 2
+
+#
+#    ProfessionOrders.BaseMoneyReward
+#        Description: Base money reward (in copper) multiplied by order's money_mult.
+#        Default:     10000 (1 Gold)
+#
+
+ProfessionOrders.BaseMoneyReward = 10000
+
+#
+#    ProfessionOrders.BaseXPReward
+#        Description: Base XP reward multiplied by order's xp_mult.
+#        Default:     5000
+#
+
+ProfessionOrders.BaseXPReward = 5000
